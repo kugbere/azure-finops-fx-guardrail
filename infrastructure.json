@@ -1,0 +1,31 @@
+{
+  "project_name": "Lagos Enterprise Cloud Workload",
+  "monthly_budget_usd": 200.0,
+  "monthly_budget_ngn": 320000.0,
+  "resources": [
+    {
+      "name": "web-app-server",
+      "service": "Virtual Machines",
+      "sku": "Standard_B2s",
+      "region": "eastus",
+      "os": "Linux",
+      "quantity": 2
+    },
+    {
+      "name": "internal-db-server",
+      "service": "Virtual Machines",
+      "sku": "Standard_B2ms",
+      "region": "westeurope",
+      "os": "Linux",
+      "quantity": 1
+    },
+    {
+      "name": "admin-jumpbox",
+      "service": "Virtual Machines",
+      "sku": "Standard_B1s",
+      "region": "southafricanorth",
+      "os": "Windows",
+      "quantity": 1
+    }
+  ]
+}
